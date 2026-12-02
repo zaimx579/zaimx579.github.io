@@ -1,0 +1,122 @@
+{
+ "updated": "2026-12-02",
+ "apps": [
+  {
+   "id": "deeni",
+   "name": "ديني",
+   "tagline": "ديني",
+   "description": "تطبيق إسلامي متكامل يعمل بدون إنترنت: المصحف بالتجويد، 12 كتاب حديث، الأذكار، السبحة، مواقيت الصلاة والقبلة، أذان بعدة مؤذنين وتذكير بالصلاة على النبي.",
+   "version": "6.0",
+   "platform": "Android",
+   "category": "ديني",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "ghost",
+   "name": "ZAIM X Ghost Browser",
+   "tagline": "متصفح الخصوصية",
+   "description": "متصفح أندرويد للخصوصية بخدمة Tor مدمجة، يعرض عنوان الـIP والدولة، مع ترجمة الصفحات وزر دائرة جديدة.",
+   "version": "1.2",
+   "platform": "Android",
+   "category": "أدوات",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "kangb",
+   "name": "KANG B",
+   "tagline": "KANG B",
+   "description": "تطبيق من تطوير ZAIM X.",
+   "version": "",
+   "platform": "Android",
+   "category": "أدوات",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "azem",
+   "name": "عازم",
+   "tagline": "عازم",
+   "description": "تطبيق صارم للإقلاع عن العادات السيئة: عدّاد أيام، خطط، تذكيرات مستمرة وحجب المواقع.",
+   "version": "1.1",
+   "platform": "Android",
+   "category": "إنتاجية",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "waqti",
+   "name": "وقتي",
+   "tagline": "وقتي",
+   "description": "يحدد وقت استخدام الهاتف بساعتين يوميًا، ويحسب وقت تشغيل الشاشة فقط ثم يقفل بعد انتهاء الوقت.",
+   "version": "1.0",
+   "platform": "Android",
+   "category": "إنتاجية",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "ostora",
+   "name": "أسطورة",
+   "tagline": "أسطورة",
+   "description": "تطبيق من تطوير ZAIM X.",
+   "version": "",
+   "platform": "Android",
+   "category": "ترفيه",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "ai",
+   "name": "ZAIM X AI",
+   "tagline": "زعيم اكس",
+   "description": "تطبيق دردشة بالذكاء الاصطناعي مجاني بتصميم أنيق: بحث على الويب، ذاكرة، وعرض الأكواد بملء الشاشة.",
+   "version": "1.1",
+   "platform": "Android",
+   "category": "ذكاء اصطناعي",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "music",
+   "name": "مشغل الموسيقى ZAIM Player",
+   "tagline": "ZAIM Player",
+   "description": "مشغل موسيقى أندرويد أصلي بواجهة عربية احترافية.",
+   "version": "1.0",
+   "platform": "Android",
+   "category": "ترفيه",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  },
+  {
+   "id": "tasks",
+   "name": "مدير المهام",
+   "tagline": "مدير المهام",
+   "description": "تطبيق بسيط لتنظيم مهامك اليومية.",
+   "version": "1.0",
+   "platform": "Android",
+   "category": "إنتاجية",
+   "pkg": "",
+   "size": "",
+   "apk": "",
+   "screenshots": []
+  }
+ ]
+}
