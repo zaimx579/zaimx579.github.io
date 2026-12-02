@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>متجر ZAIM X | تطبيقات أندرويد من تطوير ZAIM X</title>
+<meta name="description" content="متجر ZAIM X: تطبيقات أندرويد عربية من تطوير شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني. حمّل تطبيق المتجر وثبّت التطبيقات مباشرة.">
+<link rel="canonical" href="https://zaimx579.github.io/store/">
+<meta property="og:title" content="متجر ZAIM X"><meta property="og:type" content="website"><meta property="og:url" content="https://zaimx579.github.io/store/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"متجر ZAIM X","url":"https://zaimx579.github.io/store/","publisher":{"@type":"Organization","name":"ZAIM X","url":"https://zaimx579.github.io/"}}</script>
+<style>
+:root{--bg:#0b0b0f;--card:#16161d;--gold:#d4af37;--txt:#f2f2f2;--sub:#9a9aa6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:"Noto Sans Arabic",Tahoma,Arial,sans-serif}
+header{padding:36px 18px 10px;max-width:900px;margin:auto}
+h1{color:var(--gold);margin:0 0 6px;font-size:30px}.sub{color:var(--sub);font-size:13px}
+.cta{display:inline-block;margin-top:16px;background:var(--gold);color:#000;font-weight:700;padding:12px 22px;border-radius:14px;text-decoration:none}
+main{max-width:900px;margin:auto;padding:0 18px 40px}
+input{width:100%;margin:22px 0 12px;padding:13px 16px;border:0;border-radius:14px;background:var(--card);color:var(--txt);font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{background:var(--card);color:var(--txt);border:0;border-radius:20px;padding:8px 16px;cursor:pointer;font-weight:700}
+.chip.on{background:var(--gold);color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.app{background:var(--card);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:flex-start}
+.ic{width:64px;height:64px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700;color:#fff}
+.app h3{margin:0 0 2px;font-size:16px}.cat{color:var(--gold);font-size:12px}.d{color:#c9c9d2;font-size:13px;margin:6px 0 10px;line-height:1.7}
+.btn{display:inline-block;padding:7px 16px;border-radius:16px;font-size:13px;font-weight:700;text-decoration:none;background:var(--gold);color:#000}
+.btn.off{background:#24242c;color:var(--sub)}
+footer{max-width:900px;margin:auto;padding:20px 18px 40px;color:var(--sub);font-size:12px}
+</style></head><body>
+<header><h1>متجر ZAIM X</h1>
+<div class="sub">تطبيقات من تطوير شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني</div>
+<a class="cta" href="ZAIMX-Store.apk" download>تحميل تطبيق المتجر للأندرويد</a></header>
+<main><input id="q" placeholder="ابحث عن تطبيق"><div class="chips" id="chips"></div><div class="grid" id="grid"></div>
+<noscript>فعّل جافاسكربت لعرض التطبيقات.</noscript></main>
+<footer>تم التطوير بواسطة شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني. <a style="color:var(--gold)" href="https://zaimx579.github.io/">الموقع الرئيسي</a></footer>
+<script>
+var apps=[],cat="الكل",q="";
+var pal=[["#3a2c0a","#d4af37"],["#0f2a3a","#2aa3d4"],["#2a0f3a","#b04ad4"],["#0f3a22","#2ad47a"],["#3a0f14","#d42a4a"]];
+function h(s){var x=0;for(var i=0;i<s.length;i++)x=(x*31+s.charCodeAt(i))>>>0;return x}
+function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){
+ var cs=["الكل"];apps.forEach(function(a){if(cs.indexOf(a.category)<0)cs.push(a.category)});
+ document.getElementById("chips").innerHTML=cs.map(function(c){return '<button class="chip'+(c==cat?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("");
+ document.getElementById("grid").innerHTML=apps.filter(function(a){
+  return (cat=="الكل"||a.category==cat)&&(!q||(a.name+a.tagline+a.description).toLowerCase().indexOf(q.toLowerCase())>=0)
+ }).map(function(a){var p=pal[h(a.id)%pal.length];
+  var meta=(a.version?'الإصدار '+esc(a.version):'')+(a.size?' • '+esc(a.size):'');
+  return '<div class="app"><div class="ic" style="background:linear-gradient(135deg,'+p[0]+','+p[1]+')">'+esc(a.name.charAt(0).toUpperCase())+'</div><div><h3>'+esc(a.name)+'</h3><div class="cat">'+esc(a.category)+'</div><div class="d">'+esc(a.description)+'</div>'+(meta?'<div class="sub" style="margin-bottom:8px">'+meta+'</div>':'')+(a.apk?'<a class="btn" href="'+esc(a.apk)+'">تنزيل APK</a>':'<span class="btn off">قريبًا</span>')+'</div></div>'}).join("");
+ [].forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.getAttribute("data-c");render()}});
+}
+document.getElementById("q").oninput=function(e){q=e.target.value;render()};
+fetch("catalog.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){apps=j.apps;render()});
+</script></body></html>
